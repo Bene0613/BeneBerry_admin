@@ -21,7 +21,7 @@ const loadOrder = async () => {
 
   try {
     const response = await fetch(
-      `http://localhost:3000/api/v1/orders/${route.params.id}`,
+      `https://beneberry-backend.onrender.com/api/v1/orders/${route.params.id}`,
       { headers: { Authorization: `Bearer ${token}` } }
     );
 
@@ -42,7 +42,7 @@ const updateStatus = async () => {
   const token = localStorage.getItem('adminToken');
 
   const response = await fetch(
-    `http://localhost:3000/api/v1/orders/${route.params.id}/status`,
+    `https://beneberry-backend.onrender.com/api/v1/orders/${route.params.id}/status`,
     {
       method: 'PATCH',
       headers: {
@@ -69,7 +69,7 @@ const deleteOrder = async () => {
   const token = localStorage.getItem('adminToken');
 
   const response = await fetch(
-    `http://localhost:3000/api/v1/orders/${route.params.id}`,
+    `https://beneberry-backend.onrender.com/api/v1/orders/${route.params.id}`,
     {
       method: 'DELETE',
       headers: { Authorization: `Bearer ${token}` }

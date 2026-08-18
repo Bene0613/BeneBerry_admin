@@ -24,7 +24,7 @@ const loadOrders = async () => {
   }
 
   try {
-    const response = await fetch('http://localhost:3000/api/v1/orders', {
+    const response = await fetch('https://beneberry-backend.onrender.com/api/v1/orders', {
       headers: {
         Authorization: `Bearer ${token}`
       }
